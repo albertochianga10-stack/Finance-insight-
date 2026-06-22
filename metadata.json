@@ -1,0 +1,6 @@
+{
+  "name": "Finance Insight",
+  "description": "Aplicativo de Controle Financeiro Pessoal multi-moedas com controle de saldo, entradas, saídas, planejamentos e relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
